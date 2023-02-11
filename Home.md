@@ -1,4 +1,4 @@
-# Odyseed - A Precipice Game Project for Global Game Jam 2023
+# Odyseed - A Precipice Games Project for Global Game Jam 2023
 
 This is the home page for planning documentation for _Odyseed_.
 
