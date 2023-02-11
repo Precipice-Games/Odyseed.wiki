@@ -4,8 +4,9 @@ This is the home page for planning documentation for _Odyseed_.
 
 ## Development
 
-[Task Outline](Development Outline)
-[Roadmap](Development Roadmap)
+[Task Outline](Development-Outline)
+
+[Roadmap](Development-Roadmap)
 
 ## External Resources
 
